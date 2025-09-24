@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login page</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+    h3{
+        margin-top: 10px;
+        margin-left: 34%;
+    }
+.logo{
+    border-radius: 60%;
+      border-color: black;
+    height: 50px;
+    margin-left: 40%;
+    margin-top: 10%;
+    shape-margin: 20%;
+}
+.pp input{
+    
+    background-color:rgba(70, 68, 68, 0.299);
+    height: 40px;
+    border: 0;
+    border-radius: 20px;
+     width: 200px;
+    margin-left: 50px;
+ 
+}
+.container{
+    margin-top: 70px;
+    margin-left: 400px;
+    height: 400px;
+    width: 300px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow:4px 4px  6px  5px grey;
+}
+button{
+    background-color: rgb(7, 92, 219);
+     height: 40px;
+    width: 200px;
+    margin-left: 50px;
+        border-radius: 20px;
+      margin-top: 10px;
+         border: 0;
+         color: white;
+}
+</style>
+<body>
+    <div class="container">
+        <div>
+        <img src="https://bank-app-new-lc.netlify.app/images/bank.png" class="logo" alt=" logo" srcset=""> <br>
+        <h3>MY BANK</h3>
+    </div>
+<br> <br>
+  
+<div>
+
+<div class="pp">
+<input  type="text" placeholder="Accountnumber"> <br>  <br>
+<input type="text" placeholder="password"> <br>
+    </div>
+    <button onclick="login()" type="button">Login</button>
+    </div> <br>
+    <a href="https:">Forget password?</a> or <a href="https">Sign up</a>
+</body>
+<script>
+    function login() {
+ 
+        alert (' Invalid Account Number or Password! ')
+        
+    }
+</script>
+</html>
